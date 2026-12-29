@@ -14,5 +14,5 @@ if (name.includes(yourName)) {
   const lastNameIndex = firstNameIndex + name.length;
   const lastTextAfterName = text.slice(lastNameIndex);
   const newText: string = text.slice(0, firstNameIndex).concat(yourName).concat(lastTextAfterName);
-  console.log(newText);
+  console.log(newText.toLocaleLowerCase);
 }
